@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\frmproveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\frmproveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\appsalesagency\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\frmcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\frmproveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\frmproveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|c:\\users\\erick\\desktop\\appsalesagencycrud\\appsalesagency\\appsalesagency\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\appsalesagency\\capadatos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\capadatos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\appsalesagency\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\appsalesagency\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\appsalesagency\\capadatos\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\capadatos\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\appsalesagency\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\appsalesagency\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1004F87A-CE47-418F-9583-57EF92521839}|AppSalesAgency\\AppSalesAgency.csproj|solutionrelative:appsalesagency\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmProveedor.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmProveedor.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\FrmProveedor.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmProveedor.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AppSalesAgency\\FrmProveedor.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T04:19:24.383Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmProveedor.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmProveedor.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\FrmProveedor.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmProveedor.cs",
+              "RelativeToolTip": "AppSalesAgency\\FrmProveedor.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAwHwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T05:18:27.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmCliente.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmCliente.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\FrmCliente.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmCliente.cs",
+              "RelativeToolTip": "AppSalesAgency\\FrmCliente.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwGwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:38:20.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmCategoria.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\FrmCategoria.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmCategoria.cs",
+              "RelativeToolTip": "AppSalesAgency\\FrmCategoria.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAEkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T02:01:16.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Proveedor.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Proveedor.cs",
+              "RelativeToolTip": "AppSalesAgency\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T04:10:26.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmCliente.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\FrmCliente.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AppSalesAgency\\FrmCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T18:53:27.494Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmMenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmMenuPrincipal.cs",
+              "RelativeToolTip": "AppSalesAgency\\FrmMenuPrincipal.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T02:20:48.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AppSalesAgency\\FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T02:16:04.699Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Categoria.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\Categoria.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Categoria.cs",
+              "RelativeToolTip": "AppSalesAgency\\Categoria.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA7wDMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T01:12:28.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\CapaDatos\\Cliente.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\CapaDatos\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\CapaDatos\\Cliente.cs",
+              "RelativeToolTip": "AppSalesAgency\\CapaDatos\\Cliente.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwvw8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:14:48.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Form1.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\Form1.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AppSalesAgency\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T21:35:33.094Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\CapaDatos\\Usuarios.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\CapaDatos\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\CapaDatos\\Usuarios.cs",
+              "RelativeToolTip": "AppSalesAgency\\CapaDatos\\Usuarios.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswBgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T21:53:08.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Form1.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\Form1.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Form1.cs",
+              "RelativeToolTip": "AppSalesAgency\\Form1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA6wBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T23:14:23.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\CapaDatos\\Conexion.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\CapaDatos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\CapaDatos\\Conexion.cs",
+              "RelativeToolTip": "AppSalesAgency\\CapaDatos\\Conexion.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T21:58:10.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Program.cs",
+              "RelativeDocumentMoniker": "AppSalesAgency\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\AppSalesAgencyCRUD\\AppSalesAgency\\AppSalesAgency\\Program.cs",
+              "RelativeToolTip": "AppSalesAgency\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:05:58.343Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
